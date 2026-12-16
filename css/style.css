@@ -3,17 +3,17 @@
    ========================================================= */
 
 :root {
-  --bg: #f4efe8;
-  --bg-2: #ebe4da;
-  --ink: #1f1b17;
-  --ink-2: #4a433c;
-  --muted: #776d64;
-  --line: rgba(31, 27, 23, .14);
-  --dark: #1c1916;
-  --on-dark: #f4efe8;
-  --on-dark-2: #b9ada1;
-  --accent: #9a6b4f;
-  --accent-light: #d9b294;
+  --bg: #faf7f2;
+  --bg-2: #efe5da;
+  --ink: #3a2b23;
+  --ink-2: #5c483c;
+  --muted: #86705f;
+  --line: rgba(58, 43, 35, .14);
+  --dark: #3a2b23;
+  --on-dark: #faf7f2;
+  --on-dark-2: #d9c6b6;
+  --accent: #a07a62;
+  --accent-light: #e2c8b3;
 
   --serif: "Cormorant", "Times New Roman", serif;
   --sans: "Manrope", system-ui, sans-serif;
@@ -211,7 +211,6 @@ html { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-2); }
 .shot--tall { height: 72svh; aspect-ratio: 3 / 4; }
 .shot--mid  { height: 56svh; aspect-ratio: 3 / 4; }
 .shot--low  { align-self: flex-end; margin-bottom: 10svh; }
-.portfolio__end { flex: none; width: 340px; display: flex; flex-direction: column; gap: 24px; align-items: flex-start; padding-right: var(--pad); }
 
 /* ---------- foto em tela cheia ---------- */
 .full { position: relative; background: var(--bg); }
@@ -247,13 +246,13 @@ html { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-2); }
 
 /* pasta: capa na frente e duas fotos do ensaio atrás */
 .album-card__stack { position: relative; display: block; aspect-ratio: 4 / 5; margin: 0 6% 0 4%; }
-.album-card__img, .album-card__back { position: absolute; inset: 0; overflow: hidden; background: var(--bg-2); border: 6px solid #fbf8f3; }
-.album-card__img { z-index: 3; box-shadow: 0 18px 40px -12px rgba(31, 27, 23, .38), 0 2px 6px rgba(31, 27, 23, .12); transition: transform .7s var(--ease-out), box-shadow .7s var(--ease-out); }
-.album-card__back { box-shadow: 0 10px 26px -10px rgba(31, 27, 23, .35); transition: transform .7s var(--ease-out); }
+.album-card__img, .album-card__back { position: absolute; inset: 0; overflow: hidden; background: var(--bg-2); border: 6px solid #fffdf9; }
+.album-card__img { z-index: 3; box-shadow: 0 18px 40px -12px rgba(58, 43, 35, .38), 0 2px 6px rgba(58, 43, 35, .12); transition: transform .7s var(--ease-out), box-shadow .7s var(--ease-out); }
+.album-card__back { box-shadow: 0 10px 26px -10px rgba(58, 43, 35, .35); transition: transform .7s var(--ease-out); }
 .album-card__back--1 { z-index: 2; transform: rotate(4deg) translate(5%, 1%); }
 .album-card__back--2 { z-index: 1; transform: rotate(-5deg) translate(-4%, 2%); }
 .album-card__img img, .album-card__back img { width: 100%; height: 100%; object-fit: cover; transition: scale 1s var(--ease-out); }
-.album-card:hover .album-card__img { transform: translateY(-6px); box-shadow: 0 28px 50px -14px rgba(31, 27, 23, .45), 0 2px 6px rgba(31, 27, 23, .12); }
+.album-card:hover .album-card__img { transform: translateY(-6px); box-shadow: 0 28px 50px -14px rgba(58, 43, 35, .45), 0 2px 6px rgba(58, 43, 35, .12); }
 .album-card:hover .album-card__img img { scale: 1.04; }
 .album-card:hover .album-card__back--1 { transform: rotate(8deg) translate(11%, 0%); }
 .album-card:hover .album-card__back--2 { transform: rotate(-9deg) translate(-10%, 1%); }
@@ -382,7 +381,7 @@ html { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-2); }
 /* ---------- cookies ---------- */
 .cookie {
   position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 130; max-width: 760px; margin: 0 auto;
-  background: var(--bg); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(31, 27, 23, .18);
+  background: var(--bg); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 20px 60px rgba(58, 43, 35, .18);
   padding: 22px 24px; display: grid; grid-template-columns: 1fr auto; gap: 16px 28px; align-items: center;
 }
 .cookie[hidden] { display: none; }
@@ -451,7 +450,6 @@ html { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-2); }
   .shot--tall { height: 58svh; }
   .shot--mid { height: 46svh; }
   .shot--low { margin-bottom: 8svh; }
-  .portfolio__end { width: 72vw; }
 
   .full__text { padding-bottom: 10svh; }
 
