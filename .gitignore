@@ -1,0 +1,9 @@
+# fotos originais em alta resolução: não vão para o repositório
+assets/img/originais/
+
+# arquivos locais de desenvolvimento
+.claude/
+.taste-skill/
+Thumbs.db
+desktop.ini
+.DS_Store
