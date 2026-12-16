@@ -561,7 +561,7 @@
     if (rise) {
       $$('.rise__img').forEach((fig) => {
         const sp = parseFloat(fig.dataset.speed) || 1;
-        gsap.fromTo(fig, { y: 0 }, { y: () => -window.innerHeight * (mobile ? 0.45 : 0.8) * sp, ease: 'none', scrollTrigger: { trigger: rise, start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
+        gsap.fromTo(fig, { y: 0 }, { y: () => -window.innerHeight * (mobile ? 0.75 * (1 + (sp - 1) * 0.3) : 0.8 * sp), ease: 'none', scrollTrigger: { trigger: rise, start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true } });
       });
       const ph = $$('.rise__phrase');
       const tl = gsap.timeline({ scrollTrigger: { trigger: rise, start: 'top top', end: 'bottom bottom', scrub: true } });
