@@ -395,11 +395,19 @@
 
   /* ---------- hero: quadro de 3 fotos que trocam juntas ----------
      A cada troca, a 1ª e a 3ª coluna sobem e a do meio desce. */
+  // no celular: uma foto grande só, passando por todas as fotos das 3 colunas
+  const phoneHero = window.matchMedia('(max-width: 860px)').matches;
+  if (phoneHero) {
+    const all = $$('.hero__cell').map((c) => $$('.hero__slide', c));
+    const first = $('.hero__cell--1');
+    all[0].forEach((_, i) => all.forEach((st) => { const s = st[i]; if (!s) return; if (s.parentNode !== first || i) s.classList.remove('is-on'); first.appendChild(s); }));
+    $$('.hero__cell--2, .hero__cell--3').forEach((c) => c.remove());
+  }
   const cells = $$('.hero__cell');
   const stacks = cells.map((c) => $$('.hero__slide', c));
   const DIRS = [1, -1, 1]; // 1 = a foto nova entra por baixo e sobe; -1 = entra por cima e desce
   const SETS = stacks[0].length;
-  const SLIDE_TIME = 3.2; // segundos entre uma troca e outra
+  const SLIDE_TIME = phoneHero ? 2.3 : 3.2; // segundos entre uma troca e outra
   let cur = 0, heroVisible = true, timer = null, busy = false;
   const preload = (i) => stacks.forEach((st) => { const img = $('img', st[i % SETS]); if (img) img.loading = 'eager'; });
   const runBar = (i) => {
