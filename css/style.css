@@ -363,9 +363,10 @@ html { scrollbar-width: thin; scrollbar-color: var(--accent) var(--bg-2); }
 .footer__big span { display: inline-block; }
 .footer__row { display: flex; justify-content: space-between; gap: 24px 48px; flex-wrap: wrap; }
 .footer__links, .footer__legal { display: flex; flex-wrap: wrap; gap: 0 32px; }
-.footer__legal a, .footer__legal button { color: var(--on-dark-2); letter-spacing: .12em; }
+.footer__legal { gap: 0 22px; }
+.footer__legal a, .footer__legal button { color: var(--on-dark-2); font-size: 10px; font-weight: 500; letter-spacing: .12em; padding: 13px 0; }
 .footer__legal button { background: none; border: 0; cursor: pointer; }
-.footer__copy { margin-top: 24px; font-size: 13px; color: var(--on-dark-2); }
+.footer__copy { margin-top: 12px; font-size: 11px; color: var(--on-dark-2); opacity: .8; }
 
 /* ---------- lightbox ---------- */
 .lightbox { position: fixed; inset: 0; z-index: 150; background: rgba(20, 17, 14, .97); display: grid; place-items: center; padding: 72px 88px; user-select: none; }
